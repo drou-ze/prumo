@@ -1,0 +1,10 @@
+{
+  "description": "Prumo — consultoria e gestão financeira para fortalecer pequenos negócios.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

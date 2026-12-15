@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração da equipe da Prumo em frente ao IFSP Campus Guarulhos">
+  <defs>
+    <pattern id="rejunte" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="#0a0c10"/>
+      <path d="M0 0H120M0 0V120" stroke="#1b2734" stroke-width="4"/>
+    </pattern>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0c10"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#ceu)"/>
+  <rect width="1600" height="900" fill="url(#rejunte)" opacity=".55"/>
+
+  <g fill="#0788ff" opacity=".10">
+    <rect x="80" y="120" width="220" height="380" rx="4"/>
+    <rect x="1280" y="170" width="240" height="330" rx="4"/>
+  </g>
+
+  <g>
+    <rect x="330" y="210" width="940" height="330" fill="#10161e" stroke="#0788ff" stroke-width="6"/>
+    <path d="M300 210L800 96l500 114" fill="#0788ff"/>
+    <path d="M330 540H1270" stroke="#1f5f99" stroke-width="14"/>
+    <g fill="#16222e" stroke="#0788ff" stroke-width="5">
+      <rect x="380" y="270" width="110" height="270"/>
+      <rect x="550" y="270" width="110" height="270"/>
+      <rect x="745" y="270" width="110" height="270"/>
+      <rect x="940" y="270" width="110" height="270"/>
+      <rect x="1110" y="270" width="110" height="270"/>
+    </g>
+    <g fill="#0788ff">
+      <rect x="685" y="258" width="230" height="72" rx="4"/>
+      <text x="800" y="306" fill="#f7f9fc" font-family="Manrope, Arial, sans-serif" font-size="40" font-weight="800" text-anchor="middle" letter-spacing="6">IFSP</text>
+    </g>
+    <text x="800" y="392" fill="#c9d0da" font-family="DM Sans, Arial, sans-serif" font-size="26" text-anchor="middle" letter-spacing="3">CAMPUS GUARULHOS</text>
+  </g>
+
+  <rect x="0" y="540" width="1600" height="360" fill="#0d1117"/>
+  <path d="M0 690H1600" stroke="#1b2734" stroke-width="6"/>
+
+  <g fill="#0788ff">
+    <g transform="translate(430 470)">
+      <circle cx="0" cy="0" r="34"/>
+      <path d="M-48 210c0-78 20-132 48-132s48 54 48 132z"/>
+    </g>
+    <g transform="translate(620 455)">
+      <circle cx="0" cy="0" r="32"/>
+      <path d="M-46 220c0-82 18-138 46-138s46 56 46 138z"/>
+    </g>
+    <g transform="translate(800 445)">
+      <circle cx="0" cy="0" r="36"/>
+      <path d="M-52 225c0-86 22-145 52-145s52 59 52 145z"/>
+    </g>
+    <g transform="translate(980 455)">
+      <circle cx="0" cy="0" r="32"/>
+      <path d="M-46 220c0-82 18-138 46-138s46 56 46 138z"/>
+    </g>
+    <g transform="translate(1170 470)">
+      <circle cx="0" cy="0" r="34"/>
+      <path d="M-48 210c0-78 20-132 48-132s48 54 48 132z"/>
+    </g>
+  </g>
+  <g fill="#07bcff">
+    <circle cx="800" cy="409" r="8"/>
+  </g>
+
+  <g>
+    <rect x="52" y="790" width="500" height="62" fill="#0788ff"/>
+    <text x="78" y="830" fill="#f7f9fc" font-family="DM Sans, Arial, sans-serif" font-size="22" letter-spacing="2">ILUSTRAÇÃO PLACEHOLDER — SUBSTITUIR POR FOTO REAL</text>
+  </g>
+</svg>

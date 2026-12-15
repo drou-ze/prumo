@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Ilustração de capacitação: livro aberto e pessoas">
+  <rect width="320" height="220" fill="#0a0c10"/>
+  <path d="M0 0H320M0 0V220" stroke="#22303f" stroke-width="8"/>
+  <circle cx="160" cy="58" r="24" fill="#07bcff"/>
+  <path d="M112 168c0-40 20-64 48-64s48 24 48 64z" fill="#0788ff"/>
+  <path d="M40 78c34-12 66-12 100 4v84c-34-16-66-16-100-4z" fill="#111820" stroke="#0788ff" stroke-width="5"/>
+  <path d="M280 78c-34-12-66-12-100 4v84c34-16 66-16 100-4z" fill="#111820" stroke="#0788ff" stroke-width="5"/>
+  <path d="M160 82v84" stroke="#0788ff" stroke-width="5"/>
+  <path d="M56 100h68M56 120h52M196 100h68M212 120h52" stroke="#0788ff" stroke-width="4" opacity=".5"/>
+</svg>
