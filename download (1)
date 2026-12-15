@@ -1,0 +1,21 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PHP / servidor
+*.log
+.env
+.env.*
+!.env.example
+/vendor/
+
+# Arquivos temporários e backups
+*.tmp
+*.bak
+*~

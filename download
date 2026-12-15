@@ -1,0 +1,2 @@
+# Os includes sao carregados pelo PHP; nao devem ser acessiveis diretamente via HTTP.
+Require all denied

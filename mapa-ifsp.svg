@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Mapa ilustrativo da localização do IFSP Campus Guarulhos">
+  <rect width="800" height="480" fill="#0a0c10"/>
+  <g stroke="#1c2836" stroke-width="22" fill="none">
+    <path d="M-40 130H840M-40 300H840M160 -40V520M520 -40V520"/>
+  </g>
+  <g stroke="#1a2634" stroke-width="3" fill="none">
+    <path d="M-40 130H840M-40 300H840M160 -40V520M520 -40V520"/>
+  </g>
+  <path d="M-20 420C140 360 240 390 360 340S620 250 840 290" fill="none" stroke="#22303f" stroke-width="14"/>
+  <g fill="#101820" stroke="#0788ff" stroke-width="3">
+    <rect x="58" y="176" width="84" height="100"/>
+    <rect x="222" y="60" width="110" height="50"/>
+    <rect x="580" y="170" width="120" height="100"/>
+    <rect x="250" y="350" width="130" height="52"/>
+  </g>
+  <g transform="translate(400 210)">
+    <path d="M0-74c-30 0-54 24-54 54 0 40 54 96 54 96s54-56 54-96c0-30-24-54-54-54z" fill="#0788ff"/>
+    <circle cy="-20" r="20" fill="#f7f9fc"/>
+    <circle cy="-20" r="8" fill="#07bcff"/>
+  </g>
+  <g>
+    <rect x="36" y="404" width="500" height="52" fill="#0788ff"/>
+    <text x="60" y="438" fill="#f7f9fc" font-family="DM Sans, Arial, sans-serif" font-size="20">AV. SALGADO FILHO, 3501 — VILA RIO DE JANEIRO</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Ilustração de projetos de engenharia: engrenagem e planta">
+  <rect width="320" height="220" fill="#0a0c10"/>
+  <path d="M0 0H320M0 0V220" stroke="#22303f" stroke-width="8"/>
+  <rect x="42" y="42" width="156" height="140" fill="#111820" stroke="#0788ff" stroke-width="5"/>
+  <path d="M42 82h156M82 42v140" stroke="#0788ff" stroke-width="3" opacity=".35"/>
+  <path d="M62 152h50v-34h46" fill="none" stroke="#0788ff" stroke-width="6"/>
+  <circle cx="62" cy="152" r="7" fill="#07bcff"/>
+  <circle cx="158" cy="118" r="7" fill="#07bcff"/>
+  <g fill="#0788ff" transform="translate(228 108)">
+    <path d="M-12-46h24l4 14 12 5 12-8 17 17-8 12 5 12 14 4v24l-14 4-5 12 8 12-17 17-12-8-12 5-4 14h-24l-4-14-12-5-12 8-17-17 8-12-5-12-14-4v-24l14-4 5-12-8-12 17-17 12 8 12-5z"/>
+    <circle r="20" fill="#0a0c10"/>
+    <circle r="8" fill="#07bcff"/>
+  </g>
+</svg>

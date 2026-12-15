@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Ilustração de consultoria: documento e lupa">
+  <rect width="320" height="220" fill="#0a0c10"/>
+  <path d="M0 0H320M0 0V220" stroke="#22303f" stroke-width="8"/>
+  <rect x="58" y="36" width="150" height="150" rx="4" fill="#111820" stroke="#0788ff" stroke-width="5"/>
+  <path d="M82 72h96M82 98h70M82 124h86" stroke="#0788ff" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+  <path d="M82 150h44" stroke="#07bcff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="212" cy="128" r="42" fill="#0d1a28" stroke="#0788ff" stroke-width="6"/>
+  <path d="M242 160l30 30" stroke="#0788ff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M196 128l12 12 24-28" fill="none" stroke="#07bcff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
