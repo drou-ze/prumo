@@ -17,7 +17,6 @@ $assuntoInicial = isset($_GET['assunto']) && is_string($_GET['assunto']) ? $_GET
 
     <div class="contato-grade">
       <div>
-        <p class="aviso-placeholder" role="note">Formulário em modo demonstração: as mensagens não são enviadas nem armazenadas.</p>
         <div class="alerta alerta--info" id="status-demo" role="status" hidden></div>
 
         <form class="formulario" id="formulario-contato" action="#" novalidate>
