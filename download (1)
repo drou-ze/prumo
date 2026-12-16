@@ -1,8 +1,21 @@
-# Configuracao para Apache. Em Nginx, aplique regras equivalentes no servidor.
-Options -Indexes
-DirectoryIndex index.php
+# Sistema operacional
+.DS_Store
+Thumbs.db
 
-# Bloqueia arquivos ocultos, arquivos de ambiente e backups.
-<FilesMatch "(^\\.|\\.(env|ini|log|sql|bak|old|orig|save|swp)$)">
-  Require all denied
-</FilesMatch>
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PHP / servidor
+*.log
+.env
+.env.*
+!.env.example
+/vendor/
+
+# Arquivos temporários e backups
+*.tmp
+*.bak
+*~

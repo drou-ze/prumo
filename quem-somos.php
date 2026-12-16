@@ -30,6 +30,61 @@ require_once __DIR__ . '/includes/header.php';
     </div>
   </section>
 
+  <section class="secao secao-swot" aria-labelledby="titulo-swot">
+    <header class="secao__cabecalho">
+      <p class="section-label">Visão estratégica</p>
+      <h2 id="titulo-swot">Análise SWOT</h2>
+      <p>Uma leitura inicial do posicionamento da Prumo, considerando sua estrutura de extensão, equipe multidisciplinar e atuação junto a pequenos negócios.</p>
+    </header>
+
+    <div class="swot-grade">
+      <article class="swot-card swot-card--forcas reveal">
+        <p class="swot-card__sigla">S · Strengths</p>
+        <h3>Forças</h3>
+        <ul>
+          <li>Vínculo com o IFSP Campus Guarulhos, aproximando conhecimento acadêmico e demandas reais da comunidade.</li>
+          <li>Equipe com competências complementares em gestão, tecnologia, dados, processos e capacitação.</li>
+          <li>Portfólio diversificado: consultoria, capacitação, prestação de serviços e projetos de engenharia.</li>
+          <li>Metodologia orientada por escuta, diagnóstico, plano de ação e acompanhamento.</li>
+        </ul>
+      </article>
+
+      <article class="swot-card swot-card--fraquezas reveal">
+        <p class="swot-card__sigla">W · Weaknesses</p>
+        <h3>Fraquezas</h3>
+        <ul>
+          <li>Atuação em fase de consolidação, com necessidade de construir histórico de resultados e credibilidade.</li>
+          <li>Capacidade de atendimento potencialmente limitada pela disponibilidade dos integrantes e pelo calendário acadêmico.</li>
+          <li>Necessidade de padronizar processos, indicadores e formas de acompanhar os resultados dos atendimentos.</li>
+          <li>Dependência de recursos e ferramentas acessíveis para manter a operação e evoluir as soluções tecnológicas.</li>
+        </ul>
+      </article>
+
+      <article class="swot-card swot-card--oportunidades reveal">
+        <p class="swot-card__sigla">O · Opportunities</p>
+        <h3>Oportunidades</h3>
+        <ul>
+          <li>Demanda de pequenos negócios por organização financeira, controle de caixa e apoio à tomada de decisão.</li>
+          <li>Possibilidade de estabelecer parcerias com empreendedores, entidades locais e iniciativas de apoio empresarial.</li>
+          <li>Uso de ferramentas digitais e automação para ampliar a eficiência e a escala dos serviços.</li>
+          <li>Transformar os atendimentos em experiências práticas, aprendizado acadêmico e evidências de impacto local.</li>
+        </ul>
+      </article>
+
+      <article class="swot-card swot-card--ameacas reveal">
+        <p class="swot-card__sigla">T · Threats</p>
+        <h3>Ameaças</h3>
+        <ul>
+          <li>Concorrência de consultorias, profissionais independentes e conteúdos gratuitos de gestão financeira.</li>
+          <li>Resistência de empreendedores à mudança de rotina ou à adoção de controles financeiros.</li>
+          <li>Restrição de tempo e recursos dos pequenos negócios para participar das ações e implementar recomendações.</li>
+          <li>Oscilações econômicas que pressionam a saúde financeira dos negócios atendidos e dificultam o planejamento.</li>
+        </ul>
+      </article>
+    </div>
+    <p class="swot-nota">A análise é preliminar e deve ser revisada conforme a Prumo acumular atendimentos, indicadores e feedbacks dos empreendedores.</p>
+  </section>
+
   <section class="secao" aria-labelledby="titulo-acoes-detalhe">
     <header class="secao__cabecalho">
       <p class="section-label">Como atuamos</p>

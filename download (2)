@@ -1,2 +1,8 @@
-# Os includes sao carregados pelo PHP; nao devem ser acessiveis diretamente via HTTP.
-Require all denied
+# Configuracao para Apache. Em Nginx, aplique regras equivalentes no servidor.
+Options -Indexes
+DirectoryIndex index.php
+
+# Bloqueia arquivos ocultos, arquivos de ambiente e backups.
+<FilesMatch "(^\\.|\\.(env|ini|log|sql|bak|old|orig|save|swp)$)">
+  Require all denied
+</FilesMatch>
