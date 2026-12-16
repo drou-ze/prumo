@@ -1,21 +1,8 @@
-# Sistema operacional
-.DS_Store
-Thumbs.db
+# Configuracao para Apache. Em Nginx, aplique regras equivalentes no servidor.
+Options -Indexes
+DirectoryIndex index.php
 
-# Editores
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# PHP / servidor
-*.log
-.env
-.env.*
-!.env.example
-/vendor/
-
-# Arquivos temporários e backups
-*.tmp
-*.bak
-*~
+# Bloqueia arquivos ocultos, arquivos de ambiente e backups.
+<FilesMatch "(^\\.|\\.(env|ini|log|sql|bak|old|orig|save|swp)$)">
+  Require all denied
+</FilesMatch>
